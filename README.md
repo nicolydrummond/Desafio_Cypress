@@ -2,14 +2,13 @@
 
 Repositório com testes automatizados utilizando Cypress + Cucumber (BDD) para validação do site https://www.automationexercise.com
 
-## 📌 Objetivo
+### 📌 Objetivo
 Automatizar fluxos Web (UI) e API aplicando boas práticas como:
 - BDD com Cucumber
 - Page Object Model (POM)
 - Separação de camadas (UI e API)
-- Uso de dados dinâmicos
 
-## 📂 Estrutura do Projeto
+### 📂 Estrutura do Projeto
 
 cypress/
  ├── e2e/
@@ -24,12 +23,12 @@ cypress/
 - Pages: mapeamento de elementos (POM)
 
 
-## ✅ Boas práticas aplicadas
+### ✅ Boas práticas aplicadas
 - Uso de Cucumber (BDD)
 - Estrutura com Page Object Model
 - Separação entre UI e API
 
-## 🧪 Cobertura
+### 🧪 Cobertura
 
 UI:
 - Criação de usuário
@@ -41,9 +40,9 @@ API:
 - Criação de conta via endpoint
 
 
-## 👩‍💻 Autor
+### 👩‍💻 Autor
 Nicoly Drummond  
 Quality Engineering Associate | Testes Funcionais & Automação
 
-## 💬 Observações
+### 💬 Observações
 Projeto desenvolvido como desafio técnico com foco em boas práticas, organização e clareza na automação de testes.
