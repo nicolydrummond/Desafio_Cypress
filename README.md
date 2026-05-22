@@ -1,4 +1,4 @@
-# 🚀 Desafio Cypress
+## 🚀 Desafio Cypress
 
 Repositório com testes automatizados utilizando Cypress + Cucumber (BDD) para validação do site https://www.automationexercise.com
 
@@ -10,6 +10,7 @@ Automatizar fluxos Web (UI) e API aplicando boas práticas como:
 - Uso de dados dinâmicos
 
 ## 📂 Estrutura do Projeto
+
 cypress/
  ├── e2e/
  │    ├── cadastro.feature
@@ -27,8 +28,6 @@ cypress/
 - Uso de Cucumber (BDD)
 - Estrutura com Page Object Model
 - Separação entre UI e API
-- Uso de dados dinâmicos
-- Não exposição de dados sensíveis
 
 ## 🧪 Cobertura
 
